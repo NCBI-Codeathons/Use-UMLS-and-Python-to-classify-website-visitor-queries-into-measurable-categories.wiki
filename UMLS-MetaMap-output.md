@@ -15,11 +15,11 @@ text_000N_50478|MMI|315.12|National Library of Medicine (U.S.)|C0027470|[hcro]|[
 |  UMLS Concept Preferred Name | The preferred name for the UMLS concept identified in the text. |
 |  UMLS Concept Unique Identifier (CUI)  |  The CUI for the identified UMLS concept. |
 | Semantic Type List | Comma separated list of Semantic Type abbreviations for the identified UMLS concept. More information on Semantic Types and Semantic Groups can be found at (http://metamap.nlm.nih.gov/SemanticTypesAndGroups.shtml). |
-| Trigger Information | Comma separated quadruple showing what triggered MMI to identify this UMLS concept. Ordering tends to go last to first found. The quadruple consists of “UMLS concept-loc-locPos-text”. \\
-•	UMLS Concept (Pref	erred or Synonym Text) \\
-•	loc – Location in the text if identifiable. ti – Title, ab – Abstract, and tx – Free Text \\
-•	locPos – Number of the utteranc	e within the loc starting with one (1). For example, “ti-1” denotes first utterance in title. \\
-•	text – The actual text mapped to this UMLS concept identification. |
+| Trigger Information | Comma separated quadruple showing what triggered MMI to identify this UMLS concept. Ordering tends to go last to first found. The quadruple consists of “UMLS concept-loc-locPos-text”.<br>
+• UMLS Concept (Preferred or Synonym Text)<br>
+• loc – Location in the text if identifiable. ti – Title, ab – Abstract, and tx – Free Text <br>
+• locPos – Number of the utterance within the loc starting with one (1). For example, “ti-1” denotes first utterance in title.<br>
+• text – The actual text mapped to this UMLS concept identification. |
 |  Location | Summarizes where UMLS concept was found. TI – Title, AB – Abstract, TX – Free Text, TI;AB – Title and Abstract |
 | Positional Information – Bar separated list of positional information doubles showing StartPos, colon (:), and Length of each trigger identified in the Trigger Information field. StartPos begins at position zero (0) of the input text. For example, in the first line of sample results above, the “228:6 - 136:7” positional information shows that MetaMap found two triggers in the text. One starting at position 228 which is 6 characters in length (isopod) and the second at position 136 consisting of 7 characters (Isopoda). The positional information like the trigger information tends to go from last found to first found. |
 | Treecode(s) | Semicolon-separated list of any MeSH treecode(s) (http://www.nlm.nih.gov/mesh/meshhome.html) associated with the UMLS concept; field may be null if no treecodes were found for the concept. |
