@@ -1,6 +1,6 @@
 Standard report from Acquisition > Search Console > Queries.
 
-## Example
+### Example
 
 | Search query     | Clicks       | Impressions    | CTR   | Average position | 
 | ---------------- | ------------ | -------------- | ----- | ---------------- |
