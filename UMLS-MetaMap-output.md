@@ -1,18 +1,14 @@
+For more see https://metamap.nlm.nih.gov/
+
 ## Example
-
-## Data dictionary
-
-| Column | |
-| UMLS string matched | |
-| Preferred Name | |
-| Semantic Type(s) | |
 
 text_000N_50478|MMI|333.76|PubMed|C1138432|[inpr]|["PubMed"-tx-1-"pubmed"-noun-0]|TX|[54/6],[225/6],[496/6],[730/6],[1013/6],[1360/6],[1474/6],[1667/6],[1827/6],[1868/6]|L01.313.500.750.280.750;L01.313.500.750.300.188.300.650;L01.313.500.750.300.742.650;L01.470.750.500.650
 
 text_000N_50478|MMI|315.12|National Library of Medicine (U.S.)|C0027470|[hcro]|["NLM"-tx-1-"nlm"-noun-0,"National Library of Medicine"-tx-1-"national library of medicine"-noun-0,"United States National Library of Medicine"-tx-1-"united states national library of medicine"-noun-0]|TX|[319/3],[814/3],[1239/3],[1647/3],[1856/3];[78/28],[189/28],[898/28];957/42|I01.409.418.750.600.
 
+## Data dictionary
 
-
+| Column | Description |
 | ID  | Unique identifier used to identify text being processed. If no identifier is found in the text, 00000000 will be displayed. For MEDLINE ASCII formatted input, the ID is considered the PMID. |
 | Score |  MetaMap Indexing (MM I) score with a maximum score of 1000.00. The higher the score, the greater the relevance of the UMLS concept according to the MMI algorithm. The MMI results are presented in highest to lowest relevance order. |
 |  UMLS Concept Preferred Name | The preferred name for the UMLS concept identified in the text. |
