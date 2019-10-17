@@ -9,6 +9,7 @@ text_000N_50478|MMI|315.12|National Library of Medicine (U.S.)|C0027470|[hcro]|[
 ## Data dictionary
 
 | Column | Description |
+| ------- | ------------ |
 | ID  | Unique identifier used to identify text being processed. If no identifier is found in the text, 00000000 will be displayed. For MEDLINE ASCII formatted input, the ID is considered the PMID. |
 | Score |  MetaMap Indexing (MM I) score with a maximum score of 1000.00. The higher the score, the greater the relevance of the UMLS concept according to the MMI algorithm. The MMI results are presented in highest to lowest relevance order. |
 |  UMLS Concept Preferred Name | The preferred name for the UMLS concept identified in the text. |
