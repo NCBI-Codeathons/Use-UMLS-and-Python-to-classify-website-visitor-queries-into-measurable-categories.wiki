@@ -1,4 +1,5 @@
 For more see https://metamap.nlm.nih.gov/
+MetaMap output documentation https://metamap.nlm.nih.gov/Docs/MMI_Output_2014.pdf
 
 ## Example
 
