@@ -29,7 +29,9 @@ Install Java JDK. (I found https://www.digitalocean.com/community/tutorials/how-
 java -version to see if it's already installed. If needed, 
 sudo apt update
 There are several options. I used:
-sudo apt install default-jre
+sudo apt install default-jdk
+Verify that the java compiler is there:
+javac -version
 
 Go into the repo.
 
