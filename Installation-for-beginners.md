@@ -1,6 +1,6 @@
 One way to get this web app going... Written by a beginner, for other beginners. Experts can ignore this. I did these things; not sure if every beginner will have to or not. Anaconda is more than you need, but would assist in editing the Python. - Dan
 
-Install Linux. These instructions are based on using Ubuntu 18.04. I created a VM.
+Install Linux. These instructions are based on using Ubuntu 18.04. I created a VM.<br>
 sudo apt-get update
 
 Install Python. 
