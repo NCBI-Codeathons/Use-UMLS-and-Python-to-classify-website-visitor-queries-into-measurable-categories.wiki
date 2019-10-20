@@ -1,0 +1,38 @@
+One way to get this web app going... Written by a beginner, for other beginners. Experts can ignore this. I did these things; not sure if every beginner will have to or not. - Dan
+
+Install Linux. These instructions are based on using Ubuntu 18.04. I created a VM.
+sudo apt-get update
+
+Download Anaconda-Distribution, https://www.anaconda.com/distribution/#download-section
+
+Open Terminal and go to Downloads
+
+Follow the instructions at https://docs.anaconda.com/anaconda/install/linux/, but use your current file name
+
+To start Anaconda Navigator, I have needed to run this from Terminal every time I log in:
+source ~/anaconda3/bin/activate root
+anaconda-navigator
+
+I tried to set up an icon to click in the GUI. Imperfect solution: https://stackoverflow.com/questions/51691898/how-to-create-a-desktop-entry-for-anaconda-on-ubuntu-17-10
+
+Before running build.sh you will need to have a Python package running (https://anaconda.org/anaconda/virtualenv):
+conda install -c anaconda virtualenv
+
+I Created a Projects directory on the same level as Downloads, Documents, etc., and went into Projects.
+
+sudo apt-get install git-core
+
+Bring the repo down, 
+git clone git://github.com/NCBI-Codeathons/Use-UMLS-and-Python-to-classify-website-visitor-queries-into-measurable-categories
+
+Install Java JDK. (I found https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-ubuntu-18-04)
+java -version to see if it's already installed. If needed, 
+sudo apt update
+There are several options. I used:
+sudo apt install default-jre
+
+Go into the repo.
+
+May or may not be needed: chmod +x build.sh
+
+./build.sh
