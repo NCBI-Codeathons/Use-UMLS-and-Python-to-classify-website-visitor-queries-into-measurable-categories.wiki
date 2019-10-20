@@ -15,11 +15,12 @@ anaconda-navigator
 
 I tried to set up an icon to click in the GUI. Imperfect solution: https://stackoverflow.com/questions/51691898/how-to-create-a-desktop-entry-for-anaconda-on-ubuntu-17-10
 
-Before running build.sh you will need to have a Python package running (https://anaconda.org/anaconda/virtualenv):
+Install Python package, https://anaconda.org/anaconda/virtualenv
 conda install -c anaconda virtualenv
 
-I created a Projects directory on the same level as Downloads, Documents, etc., and went into Projects.
+I created a Projects directory inside my user name directory, on the same level as Downloads, Documents, etc., and went into Projects.
 
+Install git and clone the repo:
 sudo apt-get install git-core
 
 Bring the repo down, 
@@ -39,12 +40,10 @@ May or may not be needed: chmod +x build.sh
 
 ./build.sh
 
-Edit the file metamap_worker/MetaMapWorker.java, add your UMLS registration info (see https://www.nlm.nih.gov/databases/umls.html; has a license agreement)
+Edit the file metamap_worker/MetaMapWorker.java; add your UMLS registration info (see https://www.nlm.nih.gov/databases/umls.html; has a license agreement)
 
-String emailAddress = System.getenv("UMLS_EMAIL");
-
-String username = System.getenv("UMLS_USERNAME");
-
+String emailAddress = System.getenv("UMLS_EMAIL");<br>
+String username = System.getenv("UMLS_USERNAME");<br>
 String password = System.getenv("UMLS_PASSWORD");
 
 cd Projects/Use-UMLS-and-Python-to-classify-website-visitor-queries-into-measurable-categories
