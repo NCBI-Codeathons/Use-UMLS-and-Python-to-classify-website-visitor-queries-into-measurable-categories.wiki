@@ -38,3 +38,10 @@ Go into the repo.
 May or may not be needed: chmod +x build.sh
 
 ./build.sh
+
+Edit the file metamap_worker/MetaMapWorker.java, add your UMLS registration info (see https://www.nlm.nih.gov/databases/umls.html; has a license agreement)
+    String emailAddress = System.getenv("UMLS_EMAIL");
+    String username = System.getenv("UMLS_USERNAME");
+    String password = System.getenv("UMLS_PASSWORD");
+
+./run_backend_locally.sh
