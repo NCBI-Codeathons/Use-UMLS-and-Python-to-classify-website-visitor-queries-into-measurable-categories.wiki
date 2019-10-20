@@ -46,4 +46,6 @@ String username = System.getenv("UMLS_USERNAME");
 
 String password = System.getenv("UMLS_PASSWORD");
 
+cd Projects/Use-UMLS-and-Python-to-classify-website-visitor-queries-into-measurable-categories
+
 ./run_backend_locally.sh
