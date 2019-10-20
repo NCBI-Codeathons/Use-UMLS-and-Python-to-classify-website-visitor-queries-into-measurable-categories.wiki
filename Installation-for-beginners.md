@@ -50,3 +50,5 @@ export UMLS_PASSWORD=YourRegisteredUmlsPwd
 ./run_backend_locally.sh
 
 In your browser go to http://localhost:8080/
+
+You can update the "home page" by editing backend/templates/index.html
