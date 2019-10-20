@@ -3,13 +3,14 @@ One way to get this web app going... Written by a beginner, for other beginners.
 Install Linux. These instructions are based on using Ubuntu 18.04. I created a VM.
 sudo apt-get update
 
-Install Python. (I will be using conda below rather than pip)
-Anaconda-Distribution, https://www.anaconda.com/distribution/#download-section
+Install Python. 
+
+What I know how to do - install Anaconda-Distribution (includes Pandas, matplotlib, Flask, etc.), https://www.anaconda.com/distribution/#download-section
 Open Terminal and go to Downloads
-Follow the instructions at https://docs.anaconda.com/anaconda/install/linux/, but use your current file name
+Follow the instructions at https://docs.anaconda.com/anaconda/install/linux/, but use the downloaded file's name
 
 To start Anaconda Navigator, I have needed to run this from Terminal every time I log in:
-source ~/anaconda3/bin/activate root
+source ~/anaconda3/bin/activate root<br>
 anaconda-navigator
 
 I tried to set up an icon to click in the GUI. Imperfect solution: https://stackoverflow.com/questions/51691898/how-to-create-a-desktop-entry-for-anaconda-on-ubuntu-17-10
