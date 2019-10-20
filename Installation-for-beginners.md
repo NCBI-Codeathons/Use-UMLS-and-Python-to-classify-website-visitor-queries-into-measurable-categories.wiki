@@ -3,10 +3,9 @@ One way to get this web app going... Written by a beginner, for other beginners.
 Install Linux. These instructions are based on using Ubuntu 18.04. I created a VM.
 sudo apt-get update
 
-Download Anaconda-Distribution, https://www.anaconda.com/distribution/#download-section
-
+Install Python. (I will be using conda below rather than pip)
+Anaconda-Distribution, https://www.anaconda.com/distribution/#download-section
 Open Terminal and go to Downloads
-
 Follow the instructions at https://docs.anaconda.com/anaconda/install/linux/, but use your current file name
 
 To start Anaconda Navigator, I have needed to run this from Terminal every time I log in:
@@ -18,7 +17,7 @@ I tried to set up an icon to click in the GUI. Imperfect solution: https://stack
 Before running build.sh you will need to have a Python package running (https://anaconda.org/anaconda/virtualenv):
 conda install -c anaconda virtualenv
 
-I Created a Projects directory on the same level as Downloads, Documents, etc., and went into Projects.
+I created a Projects directory on the same level as Downloads, Documents, etc., and went into Projects.
 
 sudo apt-get install git-core
 
