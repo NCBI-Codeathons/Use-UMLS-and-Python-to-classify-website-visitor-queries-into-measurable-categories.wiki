@@ -9,29 +9,29 @@ What I know how to do - install Anaconda-Distribution (includes Pandas, matplotl
 Open Terminal and go to Downloads
 Follow the instructions at https://docs.anaconda.com/anaconda/install/linux/, but use the downloaded file's name
 
-To start Anaconda Navigator, I have needed to run this from Terminal every time I log in:
+To start Anaconda Navigator, I have needed to run this from Terminal every time I log in:<br>
 source ~/anaconda3/bin/activate root<br>
 anaconda-navigator
 
 I tried to set up an icon to click in the GUI. Imperfect solution: https://stackoverflow.com/questions/51691898/how-to-create-a-desktop-entry-for-anaconda-on-ubuntu-17-10
 
-Install Python package, https://anaconda.org/anaconda/virtualenv
+Install Python package, https://anaconda.org/anaconda/virtualenv<br>
 conda install -c anaconda virtualenv
 
 I created a Projects directory inside my user name directory, on the same level as Downloads, Documents, etc., and went into Projects.
 
-Install git and clone the repo:
+Install git and clone the repo:<br>
 sudo apt-get install git-core
 
-Bring the repo down, 
+Bring the repo down, <br>
 git clone git://github.com/NCBI-Codeathons/Use-UMLS-and-Python-to-classify-website-visitor-queries-into-measurable-categories
 
-Install Java JDK. (I found https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-ubuntu-18-04)
-java -version to see if it's already installed. If needed, 
-sudo apt update
-There are several options. I used:
-sudo apt install default-jdk
-Verify that the java compiler is there:
+Install Java JDK. (I found https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-ubuntu-18-04)<br>
+java -version to see if it's already installed. If needed, <br>
+sudo apt update<br>
+There are several options. I used:<br>
+sudo apt install default-jdk<br>
+Verify that the java compiler is there:<br>
 javac -version
 
 Go into the repo.
@@ -40,12 +40,11 @@ May or may not be needed: chmod +x build.sh
 
 ./build.sh
 
-Edit the file metamap_worker/MetaMapWorker.java; add your UMLS registration info (see https://www.nlm.nih.gov/databases/umls.html; has a license agreement)
-
-String emailAddress = System.getenv("UMLS_EMAIL");<br>
-String username = System.getenv("UMLS_USERNAME");<br>
-String password = System.getenv("UMLS_PASSWORD");
-
 cd Projects/Use-UMLS-and-Python-to-classify-website-visitor-queries-into-measurable-categories
+
+Set UMLS_EMAIL environment variables (documentation at https://help.ubuntu.com/community/EnvironmentVariables; this should probably be set permanently using a different method than this):<br>
+export UMLS_EMAIL=YourRegisteredUmlsEmailAddress<br>
+export UMLS_USERNAME=YourRegisteredUmlsUserName<br>
+export UMLS_PASSWORD=YourRegisteredUmlsPwd
 
 ./run_backend_locally.sh
