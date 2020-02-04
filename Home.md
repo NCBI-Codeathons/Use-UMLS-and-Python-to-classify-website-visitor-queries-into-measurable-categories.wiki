@@ -1,8 +1,12 @@
 # How to implement an MVP version of this project
 
-This is a **codeathon repo**, meaning -- we did what we could in the time allotted (3 days). Revisions afterward pulled out and enhanced Python procedures that would allow anyone a quick start, although more manual labor is involved than the team had originally envisioned. All the loose ends have been left in place. This wiki will highlight a VERY SMALL part of the work that you can use as a "minimum viable product, 4 scripts you can run on out-of-the-box exports from Google Analytics, to classify your health/medical search logs to
+This is a **codeathon repo**, meaning -- we spent the time allotted (3 days) on what we thought might be a cool idea. Revisions afterward pulled out and enhanced Python procedures that would allow anyone a quick start, but some loose ends and features not pursued have been left in place.
+
+This wiki will highlight a VERY SMALL part of the work, that a person with basic Python knowledge, and a web person with information architecture knowledge, can use to build your own a "minimum viable product." The MVP is comprised of 4 scripts that can run on out-of-the-box exports from Google Analytics, to classify your health/medical search logs to
 * The Unified Medical Language System (UMLS)
 * Your own site-specific additions such as branding, person names, etc.
+
+In the pilot site, it is estimated that an intern and an IA person could successfully tag 70 percent of the search volume of a site within a week, and render the results in Tableau. We recommend a drill-down discovery interface and interactive charts.
 
 See the README on the [repo home page[(https://github.com/NCBI-Codeathons/Use-UMLS-and-Python-to-classify-website-visitor-queries-into-measurable-categories) for more about WHY you would benefit from doing this; here you will learn more about the HOW.
 
