@@ -1,6 +1,6 @@
 # How to implement an MVP version of this project
 
-This is a **codeathon repo**, meaning -- we spent the time allotted (3 days) on what we thought might be a cool idea. Revisions afterward pulled out and enhanced Python procedures that would allow anyone a quick start, but some loose ends and features not pursued have been left in place.
+This is a **codeathon repo**, meaning, we spent three days coding what we thought would be a cool app. Three days of designing, blocking out, and coding is shorter than you might think. The repo is a bit of a mess. Therefore some revisions afterward were needed to pull out and enhance a minimum viable product (MVP) that reduces the complexity in exchange for an easier-to-user tool set.
 
 This wiki will highlight a VERY SMALL part of the work, that a person with basic Python knowledge, and a web person with information architecture knowledge, can use to build your own a "minimum viable product." The MVP is comprised of 4 scripts that can run on out-of-the-box exports from Google Analytics, to classify your health/medical search logs to
 * The Unified Medical Language System (UMLS)
