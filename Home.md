@@ -6,7 +6,7 @@ This wiki will highlight a VERY SMALL part of the work, that a person with basic
 * The Unified Medical Language System (UMLS)
 * Your own site-specific additions such as branding, person names, organizational-piece names, etc.
 
-See the README on the [repo home page[(https://github.com/NCBI-Codeathons/Use-UMLS-and-Python-to-classify-website-visitor-queries-into-measurable-categories) and inside the scripts for more about WHY you would benefit from doing this; here you will learn more about the HOW.
+See the README on the [repo home page](https://github.com/NCBI-Codeathons/Use-UMLS-and-Python-to-classify-website-visitor-queries-into-measurable-categories) and inside the scripts for more about WHY you would benefit from doing this; here you will learn more about the HOW.
 
 If your site is similar to the pilot site, an intern who knows basic Python, working with an IA person who knows the organization, should be able to tag 70 percent of your search volume within one week, and render the results in two Tableau interfaces. (Just an estimate.) For reporting, we recommend a drill-down discovery interface at four levels of specificity, and interactive charts. Tableau was used for the pilot project. The process will be much faster if the two roles can be handled by one person, because you will need to customize the match files to your site.
 
