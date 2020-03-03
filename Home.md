@@ -17,3 +17,8 @@ To understand the project file structure, see [https://drivendata.github.io/cook
 Click links on the right to learn more. 
 
 You may post issues in the issues section, but support may not be available.
+
+
+### A word on complete search analysis
+
+This project represents only 50 percent of search analysis; it focuses only on the search terms used by PEOPLE WHO HAVE FOUND YOU. Another aspect of search analysis, that is not supported here, is analyzing the terms being used in search engines that ARE NOT leading people to your site. A complete analysis includes both.
